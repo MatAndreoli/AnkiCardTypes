@@ -1,0 +1,494 @@
+/*###MIGAKU JAPANESE SUPPORT CSS STARTS###*/
+.word {
+  position: relative;
+}
+
+.word-sentence-audios {
+  display: flex;
+  flex-direction: row;
+}
+
+.popup {
+  visibility: hidden;
+  position: absolute;
+
+  z-index: 100;
+
+  padding: 7px;
+  border-radius: 5px;
+
+  text-align: left;
+
+  background-color: #e5f9ff;
+  box-shadow: rgba(0, 0, 0, 0.35) 0 5px 15px;
+}
+
+.nightMode .popup,
+.ankidroid_dark_mode .popup {
+  color: #ffffff;
+  background-color: #2b303b;
+}
+
+.popup-active .popup {
+  visibility: visible;
+}
+
+.popup-direction-u .popup {
+  left: 0;
+  bottom: calc(100% + 14px);
+}
+
+.popup-direction-d .popup {
+  left: 0;
+  top: calc(100% + 14px);
+}
+
+.popup-direction-l .popup {
+  right: calc(100% + 14px);
+  top: 0;
+}
+
+.popup-direction-r .popup {
+  left: calc(100% + 14px);
+  top: 0;
+}
+
+.popup-direction-u .popup:after {
+  content: " ";
+  position: absolute;
+  left: 5px;
+  bottom: -10px;
+  border-top: 10px solid #e5f9ff;
+  border-right: 10px solid transparent;
+  border-left: 10px solid transparent;
+  border-bottom: none;
+}
+
+.nightMode .popup-direction-u .popup:after,
+.ankidroid_dark_mode .popup-direction-u .popup:after {
+  border-top: 10px solid #2b303b;
+}
+
+.popup-direction-d .popup:after {
+  content: " ";
+  position: absolute;
+  left: 5px;
+  top: -10px;
+  border-top: none;
+  border-right: 10px solid transparent;
+  border-left: 10px solid transparent;
+  border-bottom: 10px solid #e5f9ff;
+}
+
+.nightMode .popup-direction-d .popup:after,
+.ankidroid_dark_mode .popup-direction-d .popup:after {
+  border-bottom: 10px solid #2b303b;
+}
+
+.popup-direction-l .popup:after {
+  content: " ";
+  position: absolute;
+  right: -10px;
+  top: 5px;
+  border-top: 10px solid transparent;
+  border-right: none;
+  border-left: 10px solid #e5f9ff;
+  border-bottom: 10px solid transparent;
+}
+
+.nightMode .popup-direction-l .popup:after,
+.ankidroid_dark_mode .popup-direction-l .popup:after {
+  border-left: 10px solid #2b303b;
+}
+
+.popup-direction-r .popup:after {
+  content: " ";
+  position: absolute;
+  left: -10px;
+  top: 5px;
+  border-top: 10px solid transparent;
+  border-right: 10px solid #e5f9ff;
+  border-left: none;
+  border-bottom: 10px solid transparent;
+}
+
+.nightMode .popup-direction-r .popup:after,
+.ankidroid_dark_mode .popup-direction-r .popup:after {
+  border-right: 10px solid #2b303b;
+}
+
+.popup-hover-box {
+  visibility: hidden;
+  position: absolute;
+  z-index: 50;
+}
+
+.popup-active .popup-hover-box {
+  visibility: visible;
+}
+
+.popup-direction-u .popup-hover-box {
+  left: 0;
+  bottom: 100%;
+  width: 100%;
+  height: calc(14px + 5px);
+}
+
+.popup-direction-d .popup-hover-box {
+  left: 0;
+  top: 100%;
+  width: 100%;
+  height: calc(14px + 5px);
+}
+
+.popup-direction-l .popup-hover-box {
+  top: 0;
+  right: 100%;
+  width: calc(14px + 5px);
+  height: 100%;
+}
+
+.popup-direction-r .popup-hover-box {
+  top: 0;
+  left: 100%;
+  width: calc(14px + 5px);
+  height: 100%;
+}
+
+.popup .pitch-graph {
+  font-size: 30px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.pitch-h,
+.word.active .pitch-hover-h {
+  color: #005ce6;
+}
+
+.pitch-a,
+.word.active .pitch-hover-a {
+  color: #e60000;
+}
+
+.pitch-n,
+.word.active .pitch-hover-n {
+  color: #e68a00;
+}
+
+.pitch-o,
+.word.active .pitch-hover-o {
+  color: #00802b;
+}
+
+.pitch-k,
+.word.active .pitch-hover-k {
+  color: #ac00e6;
+}
+
+.pitch-bg-h,
+.word.active .pitch-bg-hover-h {
+  background-color: #005ce6;
+}
+
+.pitch-bg-a,
+.word.active .pitch-bg-hover-a {
+  background-color: #e60000;
+}
+
+.pitch-bg-n,
+.word.active .pitch-bg-hover-n {
+  background-color: #e68a00;
+}
+
+.pitch-bg-o,
+.word.active .pitch-bg-hover-o {
+  background-color: #00802b;
+}
+
+.pitch-bg-k,
+.word.active .pitch-bg-hover-k {
+  background-color: #ac00e6;
+}
+
+.pitch-h.pitch-bg-h,
+.word.active .pitch-hover-h.pitch-bg-hover-h {
+  background-color: #002762;
+}
+
+.pitch-a.pitch-bg-a,
+.word.active .pitch-hover-a.pitch-bg-hover-a {
+  background-color: #6b0000;
+}
+
+.pitch-n.pitch-bg-n,
+.word.active .pitch-hover-n.pitch-bg-hover-n {
+  background-color: #6e4100;
+}
+
+.pitch-o.pitch-bg-o,
+.word.active .pitch-hover-o.pitch-bg-hover-o {
+  background-color: #003b14;
+}
+
+.pitch-k.pitch-bg-k,
+.word.active .pitch-hover-k.pitch-bg-hover-k {
+  background-color: #3e0053;
+}
+
+.pitch-graph {
+  display: inline-block;
+  position: relative;
+}
+
+.pitch-box {
+  display: inline-block;
+  position: relative;
+  margin-top: 0.6em;
+  margin-bottom: 0.1em;
+  margin-left: 0.2em;
+  margin-right: 0.2em;
+}
+
+.pitch-overbar {
+  display: inline-block;
+  position: absolute;
+  height: 0.1em;
+  width: 100%;
+  top: -0.275em;
+  left: 0;
+  background-color: currentColor;
+}
+
+.pitch-drop {
+  height: 0.4em;
+  width: 0.1em;
+  position: absolute;
+  top: -0.275em;
+  right: -0.075em;
+  background-color: currentColor;
+}
+
+.pitch-diamond {
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  transform: rotate(45deg) scale(0.71, 0.71);
+  margin-left: 0.05em;
+  margin-right: 0.05em;
+}
+
+.pitch-circle-left {
+  display: inline-block;
+  width: 0.25em;
+  height: 0.5em;
+  border-top-left-radius: 200% 100%;
+  border-bottom-left-radius: 200% 100%;
+  margin-left: 0.05em;
+}
+
+.pitch-circle-right {
+  display: inline-block;
+  width: 0.25em;
+  height: 0.5em;
+  border-top-right-radius: 200% 100%;
+  border-bottom-right-radius: 200% 100%;
+  margin-right: 0.05em;
+}
+
+.pitch-shape-hover .pitch-diamond,
+.pitch-shape-hover .pitch-circle-left,
+.pitch-shape-hover .pitch-circle-right {
+  display: none;
+}
+
+.pitch-shape-hover.active .pitch-diamond,
+.pitch-shape-hover.active .pitch-circle-left,
+.pitch-shape-hover.active .pitch-circle-right {
+  display: inline-block;
+}
+
+.furigana-invisible rt {
+  display: none;
+}
+
+.furigana-hover:not(.active) rt {
+  display: none;
+}
+
+ruby > rt {
+  user-select: none;
+}
+/*###MIGAKU JAPANESE SUPPORT CSS ENDS###*/
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, sans-serif;
+  background: #f5f5f5;
+  padding: 40px 20px;
+  margin: 0;
+}
+
+.layout-container {
+  max-width: 600px;
+  margin: 0 auto 60px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Layout 1: Centered Zen */
+.layout-1 .migaku-card-front {
+  text-align: center;
+}
+
+.migaku-card-content {
+  color: black;
+}
+
+/* Layout 6: Traditional Book Style */
+.layout-front .migaku-card-content {
+  margin-bottom: 25px;
+  line-height: 1.8;
+}
+
+.layout-front hr {
+  border: none;
+  border-top: 1px dashed #d1d5db;
+  margin: 20px 0;
+}
+
+.layout-front .migaku-card-translation {
+  padding-left: 20px;
+  border-left: 4px solid #3b82f6;
+}
+
+.layout-front .migaku-card-translation .field {
+  font-size: 28px !important;
+  color: #1e40af;
+  font-weight: 500;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, sans-serif;
+  background: #f5f5f5;
+  padding: 40px 20px;
+  margin: 0;
+}
+
+.layout-container {
+  max-width: 700px;
+  margin: 0 auto 60px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Layout 4: Accordion/Expandable Style */
+.layout-back .migaku-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.layout-back .migaku-card-sentence {
+  padding: 20px;
+  background: #f0f9ff;
+  border-left: 5px solid #0ea5e9;
+  border-radius: 4px;
+}
+
+.layout-back .migaku-card-translation {
+  padding: 18px 20px;
+  background: #fff7ed;
+  border-left: 5px solid #f97316;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.layout-back .section-divider {
+  margin: 15px 0;
+  height: 1px;
+  background: linear-gradient(90deg, #e5e7eb 0%, transparent 100%);
+}
+
+.layout-back .sentence-separator {
+  display: none;
+}
+
+.layout-back .migaku-card-definitions,
+.layout-back .migaku-card-examples {
+  padding: 15px 20px;
+  background: #fafafa;
+  border-radius: 4px;
+}
+
+.layout-back .migaku-indented {
+  margin-left: 10px;
+}
+
+/* DARK MODE ADDITIONS - Add these to your existing CSS */
+
+/* Dark mode for body and container */
+.nightMode body,
+.ankidroid_dark_mode body {
+  background: #1a1a1a;
+}
+
+.nightMode .layout-container,
+.ankidroid_dark_mode .layout-container {
+  background: #2d2d2d;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Dark mode for content text */
+.nightMode .migaku-card-content,
+.ankidroid_dark_mode .migaku-card-content {
+  color: #e5e5e5;
+}
+
+/* Layout 6: Traditional Book Style - Dark Mode */
+.nightMode .layout-front hr,
+.ankidroid_dark_mode .layout-front hr {
+  border-top: 1px dashed #4a4a4a;
+}
+
+.nightMode .layout-front .migaku-card-translation,
+.ankidroid_dark_mode .layout-front .migaku-card-translation {
+  border-left: 4px solid #60a5fa;
+}
+
+.nightMode .layout-front .migaku-card-translation .field,
+.ankidroid_dark_mode .layout-front .migaku-card-translation .field {
+  color: #93c5fd !important;
+}
+
+/* Layout 4: Accordion/Expandable Style - Dark Mode */
+.nightMode .layout-back .migaku-card-sentence,
+.ankidroid_dark_mode .layout-back .migaku-card-sentence {
+  background: #1e3a5f;
+  border-left: 5px solid #38bdf8;
+}
+
+.nightMode .layout-back .migaku-card-translation,
+.ankidroid_dark_mode .layout-back .migaku-card-translation {
+  background: #4a3520;
+  border-left: 5px solid #fb923c;
+}
+
+.nightMode .layout-back .section-divider,
+.ankidroid_dark_mode .layout-back .section-divider {
+  background: linear-gradient(90deg, #4a4a4a 0%, transparent 100%);
+}
+
+.nightMode .layout-back .migaku-card-definitions,
+.nightMode .layout-back .migaku-card-examples,
+.ankidroid_dark_mode .layout-back .migaku-card-definitions,
+.ankidroid_dark_mode .layout-back .migaku-card-examples {
+  background: #3a3a3a;
+}
